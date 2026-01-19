@@ -1,0 +1,15 @@
+1;AffectionatePoro;1;1;false;false
+1;AffectionatePoro;1;1;false;false
+1;AffectionatePoro;1;1;false;false
+1;AffectionatePoro;1;1;false;false
+2;Samira;3;3;true;false
+2;Samira;3;3;true;false
+2;Samira;3;3;true;false
+3;Draven;4;4;true;true
+3;Draven;4;4;true;true
+3;Draven;4;4;true;true
+4;Katarina;4;3;true;false
+4;Katarina;4;3;true;false
+5;Swain;4;7;false;true
+5;Swain;4;7;false;true
+6;Darius;10;7;false;true

@@ -1,0 +1,15 @@
+1;JubilantPoro;1;1;false;false
+1;JubilantPoro;1;1;false;false
+1;JubilantPoro;1;1;false;false
+1;JubilantPoro;1;1;false;false
+2;AcademyProdigy;3;2;true;false
+2;AcademyProdigy;3;2;true;false
+2;AcademyProdigy;3;2;true;false
+3;Caitlyn;4;4;true;false
+3;Caitlyn;4;4;true;false
+3;Caitlyn;4;4;true;false
+4;PackmotherNidalee;6;4;true;true
+4;PackmotherNidalee;6;4;true;true
+5;Udyr;6;6;false;false
+5;Udyr;6;6;false;false
+6;Aatrox;9;9;false;true

@@ -1,0 +1,15 @@
+1;JubilantPoro;1;1;false
+2;AcademyProdigy;3;2;true
+3;Caitlyn;4;4;true
+4;PackmotherNidalee;6;4;true
+5;Udyr;6;6;false
+6;Aatrox;9;9;false
+
+NOXUS
+1;AffectionatePoro;1;1;false
+2;Samira;3;3;true
+3;IronBallista;4;3;false
+3;Draven;4;4;true
+4;Katarina;4;3;true
+5;Swain;4;7;false
+6;Darius;10;7;false

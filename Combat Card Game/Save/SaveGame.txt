@@ -1,0 +1,16 @@
+Gameplay:
+currentPlayer=1
+startingRoundPlayer=1
+player1NexusHP=20
+player2NexusHP=15
+player1ManaMax=6
+player2ManaMax=6
+player1Mana=1
+player2Mana=1
+player1Passed=False
+player2Passed=False
+player1AttackToken=False
+player2AttackToken=False
+fightPhase=False
+attackerPhase=False
+defenserPhase=False
